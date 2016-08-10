@@ -8,3 +8,11 @@ To begin with:
 - 3.- ???
 - 4.- Let MYSQL do the thing
 - 5.- Profit
+
+Then you want to change the BD.properties file:
+- ip_address=localhost --> IP Address of your database, if its hosted in your own computer use localhost, if not then...:(
+- db_name=Biblioteca --> Name of Data Base, wich is Biblioteca in the text file
+- user=root --> User for your MYSQL Command Line Client
+- password=2688164 --> Password for your MYSQL Command Line Client
+- port_service=3306 --> Change this to whathever your MYSQL port uses, I use 3308, but 3306 is more common
+- driver=com.mysql.jdbc.Driver --> Dont change this
